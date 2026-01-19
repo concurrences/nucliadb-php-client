@@ -1,6 +1,16 @@
 {
-    "name": "makina-corpus/nucliadb-php-client",
+    "name": "concurrences/nucliadb-php-client",
     "description": "PHP client for NucliaDB API",
+    "authors": [
+        {
+            "name": "Makina Corpus",
+            "homepage": "https://makina-corpus.com/"
+        },
+        {
+            "name": "Concurrences",
+            "homepage": "https://www.concurrences.com"
+        }
+    ],
     "type": "library",
     "minimum-stability": "stable",
     "autoload": {
